@@ -21,6 +21,7 @@ The programme objective and the approved plan are in `programme\`. Read them fir
 | `README.md` | This file. |
 | `.gitignore` | Files Git must not track (virtual environments, caches, outputs). |
 | `programme\` | The programme objective, the approved 20-week plan, and a short guide to them. |
+| `training-materials\` | All training material: the Week 1 day files, the older handbooks and the superseded drafts. Start with `training-materials\README.md`. |
 | `week-01\` | Week 1 work. Week 1 is a redo of the earlier Days 1-4 with new training material. |
 | `archive\first-attempt-2026-11\` | Basha's first-attempt notebooks (day 01, day 02, day 03), kept unchanged as a record. |
 
@@ -37,5 +38,6 @@ Later weeks follow the same pattern: `week-02\`, `week-03\`, and so on, each wit
 ## Getting started
 
 1. Read `programme\README.md`.
-2. Read `week-01\README.md` to see where this week's work goes.
-3. Create a virtual environment in the project folder (`python -m venv .venv`). It is ignored by Git.
+2. Read `training-materials\README.md`, then the Week 1 material in `training-materials\week-01\`. Read every concept carefully.
+3. Read `week-01\README.md` to see where this week's work goes.
+4. Create a virtual environment in the project folder (`python -m venv .venv`). It is ignored by Git.

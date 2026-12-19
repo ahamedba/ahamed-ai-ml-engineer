@@ -2,6 +2,10 @@
 
 Week 1 is the restart week. Days 1-4 redo the earlier Day 1 to Day 4 material with new training material from the mentor. Day 5 is the first live check without AI, with an evidence pack and a hand-off to the mentor. The plan has the details in `..\programme\Approved_20_Week_Plan.md`, section 6.
 
+## Training material
+
+The Week 1 material is in `..\training-materials\week-01\`. Start with `Week_01_Overview.md`, then read `Day_01.md` to `Day_04.md`, one per day. Read the whole day's file before you write any code. Older handbooks for background reading are in `..\training-materials\` too. Its `README.md` gives the reading order.
+
 ## Where the work goes
 
 Put each day's work in its own folder inside `week-01\`. The folders are created as you start each day. They do not exist yet.
